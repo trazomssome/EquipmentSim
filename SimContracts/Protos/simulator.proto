@@ -1,0 +1,40 @@
+syntax = "proto3";
+
+option csharp_namespace = "EquipmentSim.Grpc";
+
+package simulator;
+
+service SimulatorControl {
+  rpc MoveAxis (MoveAxisRequest) returns (CommandReply);
+  rpc GetState (GetStateRequest) returns (SimulatorStateReply);
+}
+
+message MoveAxisRequest {
+  string axis = 1;      // "X", "Y", "Z", "T"
+  double position = 2;  // target
+  double speed = 3;     // units/sec
+}
+
+message GetStateRequest {}
+
+message CommandReply {
+  bool ok = 1;
+  string message = 2;
+}
+
+message SimulatorStateReply {
+  double x = 1;
+  double y = 2;
+  double z = 3;
+  double t = 4;
+
+  double targetX = 5;
+  double targetY = 6;
+  double targetZ = 7;
+  double targetT = 8;
+
+  double speedX = 9;
+  double speedY = 10;
+  double speedZ = 11;
+  double speedT = 12;
+}

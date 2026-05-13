@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="MotionControlApp/MotionControlApp.csproj" Id="f54363ab-9610-4036-b19f-c29c1233ee02" />
+  <Project Path="SimContracts/SimContracts.csproj" />
+  <Project Path="SimGateway/SimGateway.csproj" Id="55645f60-6940-4af5-b206-0a0c001312c3" />
+</Solution>
